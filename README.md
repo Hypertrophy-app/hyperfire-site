@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/Hypertrophy-app/hyperfire-brand/refs/heads/main/brand/HyperFire-Banner.png"/>
+<br><br>
 
 **Offline-first strength training for Android.**
 
